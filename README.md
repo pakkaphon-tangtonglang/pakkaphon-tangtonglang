@@ -3,9 +3,9 @@
 4th-year **Data Science and Business Analytics** student at KMITL, Bangkok.
 I build LLM agent systems and data pipelines, and I like checking with numbers that a design choice actually holds up.
 
-- 🤖 Working on: a multi-agent AI assistant for Thai personal finance (my senior project)
-- 📊 Interested in: LLM agents, RAG, statistical modeling, BI and analytics
-- 🌏 Languages: Thai (native), English
+- Working on: a multi-agent AI assistant for Thai personal finance (my senior project)
+- Interested in: LLM agents, RAG, statistical modeling, BI and analytics
+- Languages: Thai (native), English
 
 ### Featured projects
 
