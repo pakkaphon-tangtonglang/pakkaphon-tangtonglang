@@ -1,13 +1,20 @@
 ## Hi, I'm Pakkaphon 👋
 
-4th-year **Data Science and Business Analytics** student at KMITL, Bangkok.
-I build LLM agent systems and data pipelines, and I like checking with numbers that a design choice actually holds up.
+4th-year **Data Science and Business Analytics** student at KMITL, Bangkok, looking for Data Scientist and Data Analyst roles.
+I build end-to-end data projects (SQL pipelines, statistical and ML models, Power BI dashboards, deployed APIs), and I like checking with numbers that a design choice actually holds up.
 
 - Working on: a multi-agent AI assistant for Thai personal finance (my senior project)
-- Interested in: LLM agents, RAG, statistical modeling, BI and analytics
+- Interested in: survival analysis, statistical modeling, BI and analytics, LLM agents
 - Languages: Thai (native), English
 
 ### Featured projects
+
+**[Purchase-to-Pay Payment Analytics](https://github.com/pakkaphon-tangtonglang/p2p-payment-analytics)**: which invoices get paid late, and which make this week's payment run ([live API](https://pakkaphon-p2p-payment-analytics.azurewebsites.net/docs))
+- DuckDB SQL marts from the BPI Challenge 2019 event log: 251,734 purchase-order items, 1.6M events
+- Payment takes a median of 85 days (P90 155); five vendors hold 51% of slow items
+- Survival models (Cox, AFT, XGBoost survival) at three stages with a strict time-based split; a vendor-history baseline beat them, so the API serves it first
+- Weekly payment-run classifier (AUC 0.93 vs 0.81 baseline) and conformal 80% prediction intervals
+- 3-page Power BI dashboard, FastAPI in Docker on Azure App Service, CI with leakage tests
 
 **[Agentic AI for Personal Finance](https://github.com/pakkaphon-tangtonglang/agenticaiforpersonalfinance)**: multi-agent LLM system for Thai users, live on the web and LINE
 - LangGraph hub-and-spoke: a router splits multi-topic messages across 6 specialist agents, plus an investment-guru agent
@@ -22,6 +29,8 @@ I build LLM agent systems and data pipelines, and I like checking with numbers t
 
 ### Tech
 
+**Data:** SQL (DuckDB, PostgreSQL) · Python · pandas · NumPy · scikit-learn · statsmodels · scikit-survival · XGBoost
+**BI and viz:** Power BI (DAX, star schema) · Plotly · Folium · Streamlit
 **AI / LLM:** LangGraph · LangChain · RAG · ChromaDB · Gemini · prompt engineering · LLM evaluation
-**Data:** Python · SQL · pandas · NumPy · scikit-learn · statsmodels · Plotly · Folium · Streamlit
-**Engineering:** FastAPI · SQLAlchemy · PostgreSQL · pytest (TDD) · GitHub Actions · Render
+**Automation:** Make · n8n
+**Engineering:** FastAPI · Docker · Azure · SQLAlchemy · pytest (TDD) · GitHub Actions · Render
