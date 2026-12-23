@@ -22,7 +22,7 @@ I build end-to-end data projects (SQL pipelines, statistical and ML models, Powe
 - Router accuracy 95.6% (411/430), tax calculator 26/26 correct under 2026 Thai tax rules, 3.1x fewer tokens than a single-agent baseline
 - FastAPI on Render + Neon Postgres, receipt and bank-statement OCR, 3,314 tests at 96.6% coverage
 
-**[Bangkok Transit Property Analysis](https://github.com/pakkaphon-tangtonglang/bangkok-undervalue-condo)**: finds underpriced condos near BTS/MRT lines ([interactive map](https://pakkaphon123za-commits.github.io/bangkok-undervalue-condo/))
+**[Bangkok Transit Property Analysis](https://github.com/pakkaphon-tangtonglang/bangkok-undervalue-condo)**: finds underpriced condos near BTS/MRT lines ([interactive map](https://pakkaphon-tangtonglang.github.io/bangkok-undervalue-condo/))
 - Scraped and analyzed 9,599 transit-adjacent listings
 - Mixed-effects model with a separate price-decay rate for each transit line, plus MAD-based outlier scoring
 - Flagged 6.91% of listings as underpriced; BTS Sukhumvit has the steepest decay (−26.2% per km)
