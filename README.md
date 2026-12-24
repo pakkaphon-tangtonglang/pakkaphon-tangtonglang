@@ -23,9 +23,10 @@ I build end-to-end data projects (SQL pipelines, statistical and ML models, Powe
 - FastAPI on Render + Neon Postgres, receipt and bank-statement OCR, 3,314 tests at 96.6% coverage
 
 **[Bangkok Transit Property Analysis](https://github.com/pakkaphon-tangtonglang/bangkok-undervalue-condo)**: finds underpriced condos near BTS/MRT lines ([interactive map](https://pakkaphon-tangtonglang.github.io/bangkok-undervalue-condo/))
-- Scraped and analyzed 9,599 transit-adjacent listings
-- Mixed-effects model with a separate price-decay rate for each transit line, plus MAD-based outlier scoring
-- Flagged 6.91% of listings as underpriced; BTS Sukhumvit has the steepest decay (−26.2% per km)
+- Scraped and analyzed 9,219 listings near train stations
+- Gradient boosting estimates a fair price: 11.5% median error in buildings whose sale prices it had not seen, vs 30.1% for a linear baseline
+- Flagged 746 listings (8.1%) as underpriced with a robust MAD z-score
+- Mixed-effects model with a separate price-decay rate for each transit line; BTS Sukhumvit is the steepest (−26.8% per km)
 
 ### Tech
 
